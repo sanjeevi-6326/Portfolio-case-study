@@ -1,0 +1,15 @@
+📁 Portfolio Case Study: Why do hotel bookings get cancelled?
+
+I analysed a public dataset of 119,000+ bookings.
+
+🔹 37.1% cancelled
+🔹 Booked over 180 days ahead: 57%; within 7 days: 9.6%
+🔹 Groups cancelled most: 61.1%
+🎯 First action to test: reconfirm long-lead bookings
+
+Includes a live dashboard, a notebook and a written case study.
+
+Dashboard: [your dashboard link]
+GitHub: [your repo link]
+
+#Portfolio #DataAnalytics #Python #Pandas #Dashboard #BTech #AIandDS
